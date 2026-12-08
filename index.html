@@ -4,46 +4,53 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>OzProp viewer</title>
-  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4/dist/model-viewer.min.js"></script>
+  <meta name="description" content="OzGate's VRML 1.0 models and Traveler worlds (1998–2014), converted to glTF with an AR viewer.">
   <style>
-    html, body { margin: 0; height: 100%; background: #16171c; color: #e8e6e1;
-                 font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow: hidden; }
-    model-viewer { width: 100%; height: 100%; --poster-color: transparent; display: block; }
-    .caption { position: fixed; top: max(14px, env(safe-area-inset-top)); left: 0; right: 0;
-               text-align: center; pointer-events: none; padding: 0 16px; z-index: 2; }
-    .caption h1 { margin: 0 0 4px; font-size: 22px; font-weight: 600; letter-spacing: .02em; }
-    .caption p { margin: 0; font-size: 13px; color: #a9a7a2; }
-    .hint { position: fixed; left: 0; right: 0; bottom: max(18px, env(safe-area-inset-bottom));
-            text-align: center; font-size: 12px; color: #8d8b87; pointer-events: none; z-index: 2; }
-    #ar-button { position: absolute; left: 50%; transform: translateX(-50%); bottom: 44px;
-                 background: #f2c14e; color: #1b1b1b; border: none; border-radius: 24px;
-                 padding: 12px 22px; font: 600 15px system-ui, sans-serif; white-space: nowrap;
-                 box-shadow: 0 2px 10px rgba(0,0,0,.45); cursor: pointer; }
-    #ar-button svg { vertical-align: -3px; margin-right: 6px; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #16171c; color: #e8e6e1;
+                 font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    header { padding: max(22px, env(safe-area-inset-top)) 16px 6px; text-align: center; }
+    header h1 { margin: 0 0 6px; font-size: 26px; font-weight: 600; letter-spacing: .02em; }
+    header p { margin: 0 auto; max-width: 560px; font-size: 13px; line-height: 1.45; color: #a9a7a2; }
+    main { max-width: 1100px; margin: 0 auto; padding: 0 12px max(28px, env(safe-area-inset-bottom)); }
+    h2 { font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em;
+         color: #f2c14e; margin: 26px 4px 10px; }
+    h2 span { color: #8d8b87; font-weight: 400; letter-spacing: 0; text-transform: none; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+    @media (max-width: 380px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+    a.tile { display: block; text-decoration: none; color: inherit; background: #22242b;
+             border-radius: 12px; overflow: hidden; border: 1px solid #2c2f38; transition: border-color .15s, transform .15s; }
+    a.tile:hover, a.tile:focus-visible { border-color: #f2c14e; transform: translateY(-2px); outline: none; }
+    a.tile img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: #22242b; }
+    a.tile .t { padding: 8px 10px 10px; }
+    a.tile .n { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    a.tile .m { font-size: 11px; color: #8d8b87; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    footer { text-align: center; font-size: 12px; color: #6f6d69; padding: 10px 16px 30px; }
+    footer a { color: #a9a7a2; }
   </style>
 </head>
 <body>
-  <div class="caption">
-    <h1>OzProp</h1>
-    <p>Original VRML 1.0 model from 1998, converted to glTF</p>
-  </div>
-
-  <model-viewer src="model.glb"
-                alt="OzProp, a low-poly 3D head with spiky golden hair from 1998"
-                camera-controls
-                touch-action="pan-y"
-                auto-rotate
-                shadow-intensity="1"
-                environment-image="neutral"
-                ar
-                ar-modes="webxr scene-viewer quick-look"
-                ar-scale="auto"
-                camera-orbit="0deg 80deg auto">
-    <button id="ar-button" slot="ar-button">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>View in your space
-    </button>
-  </model-viewer>
-
-  <div class="hint">Drag to rotate &middot; pinch or scroll to zoom</div>
+  <header>
+    <h1>OzProp viewer</h1>
+    <p>Original VRML 1.0 models and Traveler worlds by OzGate, converted to glTF. Tap one to view it in 3D or place it in your space with AR.</p>
+  </header>
+  <main id="gallery"><noscript>This gallery needs JavaScript.</noscript></main>
+  <footer><a href="https://OzGate.github.io/ozprop/">OzGate.github.io/ozprop</a> &middot; <a href="https://github.com/OzGate/ozprop">Source on GitHub</a></footer>
+  <script>
+    const SECTIONS = ["Models", "Avatars", "Traveler worlds"];
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+    fetch("models.json").then(r => r.json()).then(list => {
+      const main = document.getElementById("gallery");
+      main.innerHTML = SECTIONS.map(sec => {
+        const items = list.filter(m => m.section === sec);
+        if (!items.length) return "";
+        return `<section><h2>${esc(sec)} <span>(${items.length})</span></h2><div class="grid">` +
+          items.map(m => `<a class="tile" href="view.html?m=${encodeURIComponent(m.slug)}">
+              <img src="thumbs/${esc(m.slug)}.png" alt="${esc(m.name)}, a converted VRML ${sec === "Traveler worlds" ? "Traveler world" : "model"}" loading="lazy" decoding="async" width="400" height="400">
+              <div class="t"><div class="n">${esc(m.name)}</div><div class="m">${esc(m.orig)}${m.year ? " · " + esc(m.year) : ""}</div></div></a>`).join("") +
+          `</div></section>`;
+      }).join("");
+    });
+  </script>
 </body>
 </html>

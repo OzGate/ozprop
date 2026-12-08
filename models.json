@@ -1,0 +1,281 @@
+[
+ {
+  "slug": "ozprop",
+  "name": "OzProp",
+  "section": "Models",
+  "file": "model.glb",
+  "orig": "OzProp (1998 VRML 1.0)",
+  "year": "1998",
+  "note": "Low-poly golden-haired elf head, 25 cm tall"
+ },
+ {
+  "slug": "ozgate-sign",
+  "name": "OzGate Sign",
+  "section": "Models",
+  "file": "models/ozgate-sign.glb",
+  "orig": "OzGate_1.wrl",
+  "year": "2005",
+  "note": "3D \"OzGate\" lettering (Deep Exploration export)",
+  "size_m": "1.0"
+ },
+ {
+  "slug": "ikarab",
+  "name": "Ikarab",
+  "section": "Models",
+  "file": "models/ikarab.glb",
+  "orig": "ikarab.wrl",
+  "year": "2004",
+  "note": "Also used by the Admin Traveler world (admin.dsv x3 merged here)",
+  "size_m": "0.3"
+ },
+ {
+  "slug": "rover",
+  "name": "Rover",
+  "section": "Models",
+  "file": "models/rover.glb",
+  "orig": "rover.wrl",
+  "year": "2004",
+  "note": "",
+  "size_m": "0.4"
+ },
+ {
+  "slug": "ozportal",
+  "name": "OzPortal",
+  "section": "Models",
+  "file": "models/ozportal.glb",
+  "orig": "ozportal.wrl",
+  "year": "2003",
+  "note": "portal.wrl (3 versions) merged",
+  "size_m": "0.3"
+ },
+ {
+  "slug": "port",
+  "name": "Port",
+  "section": "Models",
+  "file": "models/port.glb",
+  "orig": "port.wrl",
+  "year": "2003",
+  "note": "",
+  "size_m": "0.3"
+ },
+ {
+  "slug": "colorport",
+  "name": "Color Port",
+  "section": "Models",
+  "file": "models/colorport.glb",
+  "orig": "colorportred.wrl",
+  "year": "2002",
+  "note": "red/green/blue variants merged",
+  "size_m": "0.3"
+ },
+ {
+  "slug": "stand",
+  "name": "Stand",
+  "section": "Models",
+  "file": "models/stand.glb",
+  "orig": "stand.wrl",
+  "year": "2005",
+  "note": "",
+  "size_m": "0.3"
+ },
+ {
+  "slug": "link-stand",
+  "name": "Link Stand",
+  "section": "Models",
+  "file": "models/link-stand.glb",
+  "orig": "link_stand.wrl",
+  "year": "2005",
+  "note": "",
+  "size_m": "0.3"
+ },
+ {
+  "slug": "bar",
+  "name": "Bar",
+  "section": "Models",
+  "file": "models/bar.glb",
+  "orig": "bar2.wrl",
+  "year": "2005",
+  "note": "",
+  "size_m": "0.4"
+ },
+ {
+  "slug": "sign",
+  "name": "Sign",
+  "section": "Models",
+  "file": "models/sign.glb",
+  "orig": "sign.wrl",
+  "year": "2014",
+  "note": "sign2.wrl merged",
+  "size_m": "0.3"
+ },
+ {
+  "slug": "dslogo",
+  "name": "DS Logo",
+  "section": "Models",
+  "file": "models/dslogo.glb",
+  "orig": "dslogo.wrl",
+  "year": "2004",
+  "note": "2004 version",
+  "size_m": "0.25"
+ },
+ {
+  "slug": "dslogo-2003",
+  "name": "DS Logo (2003)",
+  "section": "Models",
+  "file": "models/dslogo-2003.glb",
+  "orig": "dslogo.wrl",
+  "year": "2003",
+  "note": "dslogobak.wrl identical",
+  "size_m": "0.25"
+ },
+ {
+  "slug": "volcano",
+  "name": "Volcano",
+  "section": "Models",
+  "file": "models/volcano.glb",
+  "orig": "volcano1.wrl",
+  "year": "2005",
+  "note": "",
+  "size_m": "0.3"
+ },
+ {
+  "slug": "mars",
+  "name": "Mars",
+  "section": "Models",
+  "file": "models/mars.glb",
+  "orig": "mars.wrl",
+  "year": "2005",
+  "note": "",
+  "size_m": "0.3"
+ },
+ {
+  "slug": "phobos",
+  "name": "Phobos",
+  "section": "Models",
+  "file": "models/phobos.glb",
+  "orig": "phobos.wrl",
+  "year": "2005",
+  "note": "",
+  "size_m": "0.25"
+ },
+ {
+  "slug": "deimos",
+  "name": "Deimos",
+  "section": "Models",
+  "file": "models/deimos.glb",
+  "orig": "deimos.wrl",
+  "year": "2005",
+  "note": "",
+  "size_m": "0.25"
+ },
+ {
+  "slug": "ball",
+  "name": "Ball",
+  "section": "Models",
+  "file": "models/ball.glb",
+  "orig": "ball1.wrl",
+  "year": "2004",
+  "note": "ball1/ball2 (4 files) merged",
+  "size_m": "0.25"
+ },
+ {
+  "slug": "balls",
+  "name": "Balls",
+  "section": "Models",
+  "file": "models/balls.glb",
+  "orig": "balls.wrl",
+  "year": "2003",
+  "note": "",
+  "size_m": "0.5"
+ },
+ {
+  "slug": "cube",
+  "name": "Spinning Cube",
+  "section": "Models",
+  "file": "models/cube.glb",
+  "orig": "cube1.wrl",
+  "year": "2003",
+  "note": "cube1-cube12 colour variants merged",
+  "size_m": "0.25"
+ },
+ {
+  "slug": "az-eldown",
+  "name": "AZ Elevator Down",
+  "section": "Models",
+  "file": "models/az-eldown.glb",
+  "orig": "AZ_ELD~1.WRL",
+  "year": "2007",
+  "note": "trueSpace export",
+  "size_m": "0.5"
+ },
+ {
+  "slug": "auqa",
+  "name": "AUQA",
+  "section": "Avatars",
+  "file": "models/auqa.glb",
+  "orig": "AUQA_opt.WRL",
+  "year": "2004",
+  "note": "AUQA_opt_nocam (2 identical files) merged",
+  "size_m": "0.25"
+ },
+ {
+  "slug": "stonehenge",
+  "name": "Stonehenge",
+  "section": "Traveler worlds",
+  "file": "models/stonehenge.glb",
+  "orig": "stonheng.dsv",
+  "year": "2004",
+  "note": "stonheng.dsv with 4 inlined parts; stonheng.olv revisions merged",
+  "size_m": "1.0"
+ },
+ {
+  "slug": "lounge",
+  "name": "Lounge",
+  "section": "Traveler worlds",
+  "file": "models/lounge.glb",
+  "orig": "lounge.wrl",
+  "year": "2005",
+  "note": "2 versions, kept the one with more geometry",
+  "size_m": "1.0"
+ },
+ {
+  "slug": "admin-plaza",
+  "name": "Admin Plaza",
+  "section": "Traveler worlds",
+  "file": "models/admin-plaza.glb",
+  "orig": "pelda_12.wrl",
+  "year": "2004",
+  "note": "admin01-06, pelda_7, pelda_12oz merged (same scene)",
+  "size_m": "1.0"
+ },
+ {
+  "slug": "pavilion",
+  "name": "Pavilion",
+  "section": "Traveler worlds",
+  "file": "models/pavilion.glb",
+  "orig": "fallpavilion.wrl",
+  "year": "2004",
+  "note": "pavilion.wrl x2 merged (same geometry)",
+  "size_m": "1.0"
+ },
+ {
+  "slug": "theatre",
+  "name": "Theatre",
+  "section": "Traveler worlds",
+  "file": "models/theatre.glb",
+  "orig": "theatre.wrl",
+  "year": "2002",
+  "note": "",
+  "size_m": "1.0"
+ },
+ {
+  "slug": "lake",
+  "name": "Lake",
+  "section": "Traveler worlds",
+  "file": "models/lake.glb",
+  "orig": "lake_edit.wrl",
+  "year": "2006",
+  "note": "",
+  "size_m": "1.0"
+ }
+]
